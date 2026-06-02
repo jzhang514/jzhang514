@@ -6,7 +6,7 @@ I am a value-driven data scientist that focuses on racial equity issues in my pe
 
 ## What I Work On
 - Reesarch and data analysis used for the purposes of uplifting community lived experiences
-- Geographic analysis across California to identify our highest need communities and center equity in policy and fnuding at various levels of government
+- Geographic analysis across California to identify our highest need communities and center equity in policy and and funding decisions
 - Creating data-driven tools for grassroots organizers to use for advocacy and power building
 
 ## Tools & Technologies
