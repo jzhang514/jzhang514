@@ -21,10 +21,10 @@ I am a value-driven data scientist that focuses on racial equity issues in my pe
 
 ## Featured Projects
 - **[Stop the Stops: Ending Racially Biased and Ineffective LAPD Traffic Stops](https://www.catalystcalifornia.org/campaign-tools/publications/stop-the-stops-ending-racially-biased-and-ineffective-lapd-traffic-stops) -A report used to advocate for the end of racist pretextual stops in LA City. Data findings were shared with LA city council members and supported advocacy efforts that resulted in a unanimous vote passing a motion to end pretextual stops by LAPD. 
-- 
+  
 -  **[End Gang Profiling in Southeast San Diego](https://www.catalystcalifornia.org/campaign-tools/maps-and-data/end-gang-profiling-in-southeast-san-diego-data-and-stories-from-community-members)** –A report highlighting the racist gang profiling practices of the San Diego police department and how these practices disproportionatley impact Southeast San Diego. This tool was created in partnership, and on behalf of Pillars of the Community to support their deep advocacy efforts for the Southeast San Diego community.
 
 -  **[Red Tape to Recovery: Tracking Altadena Rebuilding After the Eaton Fire](https://catalystca.maps.arcgis.com/apps/dashboards/5aac849a3ada4c79b1ac1677964530e8)** – A data dashboard and detailed analysis on the recovery process Altadenans face after the devestating fire in January of 2025 burned 24,000 acres and many homes in this historic and cherished Black neighborhood.  
   https://github.com/catalystcalifornia/altadena_recovery_rebuild
 
-## Connect With Me on [LinkedIn](https://www.linkedin.com/in/jenniferzhang3/))
+## Connect With Me on [LinkedIn](https://www.linkedin.com/in/jenniferzhang3/)
